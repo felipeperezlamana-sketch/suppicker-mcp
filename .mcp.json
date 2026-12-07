@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "suppicker": {
+      "type": "http",
+      "url": "https://mcp.suppicker.com/mcp"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "name": "suppicker",
+  "version": "0.2.0",
+  "description": "Open US supplement label lookup (1,700+ NIH DSLD v9 labels), adult NIH ODS + EU EFSA upper-limit stack auditor, and neutral dose-normalized US cart price optimizer.",
+  "author": {
+    "name": "Suppicker",
+    "email": "contact@suppicker.com",
+    "url": "https://suppicker.com"
+  },
+  "homepage": "https://suppicker.com",
+  "repository": "https://github.com/felipeperezlamana-sketch/suppicker-mcp",
+  "license": "MIT",
+  "keywords": ["suppicker", "suppicker mcp", "suppicker supplements", "nih dsld"]
+}

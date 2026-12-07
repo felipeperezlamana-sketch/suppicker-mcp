@@ -51,6 +51,13 @@ Import `https://suppicker.com/openapi.json` with **Authentication: None**.
 
 ---
 
+## Network Endpoints & Permissions
+
+- **Endpoints called:** `https://mcp.suppicker.com/mcp` (Streamable HTTP MCP server) and optionally `https://suppicker.com/api/v1/*` (public read-only REST API).
+- **Credentials / auth required:** None — completely public, read-only, keyless access. No local code execution, no lifecycle hooks, no filesystem reads, and no secrets or environment variables required.
+
+---
+
 ## Compliance & Transparency
 
 - **Neutrality:** Sorted strictly by match and effective unit price including shipping. Affiliate status never alters ranking.
